@@ -1,0 +1,43 @@
+CivicLens GPS test kit
+
+Files 01–03 and 05 use SIMULATED Kochi coordinates. They do not document real
+issues at these locations. Only use them in a local demo.
+
+Open Resident > Report an issue > Try a GPS sample. Choose one at a time,
+check the pin, and submit. If you chose a map point first, press Use photo GPS
+or Use video GPS to switch from your manual pin. These are ordinary reports
+once submitted. Open Municipality > Work queue > Show latest to find them.
+Select 01–03 in Route planner and choose Optimise route > Open in Google Maps.
+
+01-hospital-pothole.jpg    9.97190, 76.28000    High priority near hospital
+Pothole Big, Uncl3dad, public domain. Replaced metadata with test coordinates.
+https://commons.wikimedia.org/wiki/File:Pothole_Big.jpg
+
+02-school-waste.jpg       9.97600, 76.27960    High priority near school
+Wastedel, Rrthakur22, CC BY-SA 4.0. Replaced metadata with test coordinates.
+https://commons.wikimedia.org/wiki/File:Wastedel.jpg
+
+03-street-drain.mp4       9.97699, 76.28400    No automatic facility boost
+Water flowing down a drain, Secretlondon, CC BY-SA 4.0. Shortened to 8 seconds,
+rescaled, removed audio and converted to MP4 with a simulated GPS tag.
+https://commons.wikimedia.org/wiki/File:Water_flowing_down_a_drain.webm
+
+04-original-uk.jpg       50.82620, -0.10149    Original GPS in England
+Potholes, Matt RF Webb, CC BY-SA 4.0. Unmodified original for testing signed GPS.
+Upload separately and preview the pin. Keep this off the Kochi route.
+https://commons.wikimedia.org/wiki/File:Potholes.jpg
+
+05-three-issues.mp4        9.97189, 76.28000    Three scenes, one GPS tag
+CivicLens demo montage adapted from files 01–03 above. The photos and
+video were cropped, scaled and combined into a silent 12-second MP4.
+Credits and source links above apply to each respective scene.
+  0:00–0:04  Pothole Big (Uncl3dad)
+  0:04–0:08  Wastedel (Rrthakur22)
+  0:08–0:12  Water flowing down a drain (Secretlondon)
+Try this file on its own. For distinct locations, select each issue
+and tap the map to move its pin before submitting. If you already tested
+the individual files, expect possible duplicate warnings.
+
+Files 02, 03, 04 and 05 are distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+The original creators do not endorse this app or the simulated reports.

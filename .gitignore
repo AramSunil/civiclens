@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.data/
+.env*
+*.log
+*.sqlite*
+.tmp/
+.models/
+CivicLens-source.zip
+CivicLens-GPS-samples.zip
+CivicLens_Student_Innovation_Grant_Application*.docx
